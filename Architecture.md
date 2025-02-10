@@ -1,0 +1,1 @@
+This page serves as a quick overview over the architecture of the SWWAO project by EDBanden
